@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { Container, Header } from '../components/layout'
 import { localSnacks } from '../models/snacks'
 import { Grid, Card, Img, Info, Title, Desc, Price, Actions, Button } from '../components/snacks'
@@ -14,6 +14,21 @@ export type CartItem = {
 
 const Home: React.FC = () => {
   const [cart, setCart] = useState<CartItem[]>([])
+
+  // Carregar carrinho do localStorage ao iniciar
+  useEffect(() => {
+    const saved = localStorage.getItem('cart')
+    if (saved) {
+      try {
+        setCart(JSON.parse(saved))
+      } catch {}
+    }
+  }, [])
+
+  // Salvar carrinho no localStorage sempre que mudar
+  useEffect(() => {
+    localStorage.setItem('cart', JSON.stringify(cart))
+  }, [cart])
 
   const addToCart = (id: number) => {
     const snack = localSnacks.find((s) => s.id === id)
@@ -66,7 +81,7 @@ const Home: React.FC = () => {
             </ul>
           )}
           <p>Total: R$ {total.toFixed(2)}</p>
-          <Link to="/restaurante/1">Finalizar pedido</Link>
+          <Button as={Link} to="/restaurante/1" style={{ marginTop: 16 }}>Finalizar pedido</Button>
         </div>
       </Container>
     </>
