@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#1e1e1e"/>
+  <rect x="25" y="50" width="150" height="20" rx="10" fill="#d4a373"/>
+  <rect x="35" y="40" width="130" height="12" rx="6" fill="#52b788"/>
+  <rect x="30" y="72" width="140" height="10" rx="5" fill="#e63946"/>
+  <rect x="25" y="82" width="150" height="20" rx="10" fill="#f1c40f"/>
+  <text x="100" y="25" text-anchor="middle" font-family="Arial" font-size="14" fill="#fff">Burger Dark</text>
+</svg>

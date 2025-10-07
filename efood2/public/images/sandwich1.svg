@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#fff8f2"/>
+  <rect x="20" y="46" width="160" height="16" rx="8" fill="#a8dadc"/>
+  <rect x="28" y="36" width="144" height="12" rx="6" fill="#457b9d"/>
+  <rect x="24" y="65" width="152" height="10" rx="5" fill="#e76f51"/>
+  <rect x="20" y="78" width="160" height="18" rx="9" fill="#f4a261"/>
+  <text x="100" y="25" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Sandwich</text>
+</svg>

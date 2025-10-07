@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#fff8f2"/>
+  <rect x="20" y="50" width="160" height="18" rx="9" fill="#cdb4db"/>
+  <rect x="30" y="40" width="140" height="12" rx="6" fill="#bde0fe"/>
+  <rect x="25" y="70" width="150" height="9" rx="4" fill="#ffafcc"/>
+  <rect x="20" y="80" width="160" height="18" rx="9" fill="#ffc6ff"/>
+  <text x="100" y="25" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Cookies</text>
+</svg>

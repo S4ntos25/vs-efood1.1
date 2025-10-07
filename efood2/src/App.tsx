@@ -2,7 +2,7 @@ import React from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
 import Home from './pages/Home'
-import Restaurante from './pages/Restaurante'
+// import Restaurante from './pages/Restaurante'
 
 function App() {
   return (

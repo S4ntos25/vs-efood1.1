@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#fff8f2"/>
+  <rect x="20" y="50" width="160" height="20" rx="10" fill="#f9c74f"/>
+  <rect x="30" y="40" width="140" height="12" rx="6" fill="#90be6d"/>
+  <rect x="25" y="72" width="150" height="10" rx="5" fill="#f94144"/>
+  <rect x="20" y="82" width="160" height="20" rx="10" fill="#f8961e"/>
+  <text x="100" y="25" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Burger Classic</text>
+</svg>
