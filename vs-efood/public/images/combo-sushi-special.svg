@@ -1,0 +1,138 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="plateGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f8f8;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="riceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f8f8ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="salmonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff8c69;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fa8072;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e9967a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tunaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc143c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b22222;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="avocadoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9acd32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8fbc8f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b8e23;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="noriGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2f4f4f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1c1c1c;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="wasabiGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#9acd32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b8e23;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2f4f4f;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#708090;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with Japanese aesthetic -->
+  <rect width="300" height="200" fill="#1a1a1a"/>
+  <rect width="300" height="200" fill="url(#backgroundGradient)"/>
+  
+  <!-- Bamboo pattern decoration -->
+  <rect x="20" y="30" width="4" height="40" fill="#8fbc8f" opacity="0.3"/>
+  <rect x="26" y="25" width="4" height="50" fill="#9acd32" opacity="0.3"/>
+  <rect x="270" y="35" width="4" height="35" fill="#8fbc8f" opacity="0.3"/>
+  <rect x="276" y="30" width="4" height="45" fill="#9acd32" opacity="0.3"/>
+  
+  <!-- Traditional Japanese plate -->
+  <ellipse cx="150" cy="120" rx="120" ry="65" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="115" rx="115" ry="60" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="150" cy="115" rx="110" ry="55" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <!-- Sushi pieces arranged beautifully -->
+  
+  <!-- Salmon nigiri (left) -->
+  <ellipse cx="90" cy="100" rx="16" ry="10" fill="url(#riceGradient)"/>
+  <ellipse cx="90" cy="95" rx="18" ry="8" fill="url(#salmonGradient)"/>
+  <path d="M 72 95 Q 90 90 108 95 Q 90 100 72 95" fill="url(#salmonGradient)" opacity="0.8"/>
+  <ellipse cx="90" cy="93" rx="15" ry="6" fill="#ff7f50" opacity="0.7"/>
+  
+  <ellipse cx="85" cy="120" rx="16" ry="10" fill="url(#riceGradient)"/>
+  <ellipse cx="85" cy="115" rx="18" ry="8" fill="url(#salmonGradient)"/>
+  <path d="M 67 115 Q 85 110 103 115 Q 85 120 67 115" fill="url(#salmonGradient)" opacity="0.8"/>
+  
+  <!-- Tuna nigiri (center-left) -->
+  <ellipse cx="125" cy="95" rx="16" ry="10" fill="url(#riceGradient)"/>
+  <ellipse cx="125" cy="90" rx="18" ry="8" fill="url(#tunaGradient)"/>
+  <path d="M 107 90 Q 125 85 143 90 Q 125 95 107 90" fill="url(#tunaGradient)" opacity="0.9"/>
+  <ellipse cx="125" cy="88" rx="15" ry="6" fill="#cd5c5c" opacity="0.8"/>
+  
+  <ellipse cx="120" cy="125" rx="16" ry="10" fill="url(#riceGradient)"/>
+  <ellipse cx="120" cy="120" rx="18" ry="8" fill="url(#tunaGradient)"/>
+  <path d="M 102 120 Q 120 115 138 120 Q 120 125 102 120" fill="url(#tunaGradient)" opacity="0.9"/>
+  
+  <!-- California roll (center-right) -->
+  <ellipse cx="175" cy="100" rx="12" ry="12" fill="url(#riceGradient)"/>
+  <circle cx="175" cy="100" r="10" fill="url(#noriGradient)"/>
+  <circle cx="175" cy="100" r="8" fill="url(#riceGradient)"/>
+  <ellipse cx="175" cy="98" rx="3" ry="2" fill="url(#avocadoGradient)"/>
+  <ellipse cx="175" cy="102" rx="2" ry="3" fill="#ff6347"/>
+  <circle cx="175" cy="100" r="0.5" fill="#000"/>
+  
+  <ellipse cx="170" cy="125" rx="12" ry="12" fill="url(#riceGradient)"/>
+  <circle cx="170" cy="125" r="10" fill="url(#noriGradient)"/>
+  <circle cx="170" cy="125" r="8" fill="url(#riceGradient)"/>
+  <ellipse cx="170" cy="123" rx="3" ry="2" fill="url(#avocadoGradient)"/>
+  <ellipse cx="170" cy="127" rx="2" ry="3" fill="#ff6347"/>
+  
+  <!-- Salmon roll (right) -->
+  <ellipse cx="210" cy="95" rx="12" ry="12" fill="url(#noriGradient)"/>
+  <circle cx="210" cy="95" r="10" fill="url(#riceGradient)"/>
+  <ellipse cx="210" cy="93" rx="4" ry="3" fill="url(#salmonGradient)"/>
+  <ellipse cx="210" cy="97" rx="2" ry="2" fill="url(#avocadoGradient)"/>
+  <circle cx="210" cy="95" r="0.5" fill="#000"/>
+  
+  <ellipse cx="205" cy="120" rx="12" ry="12" fill="url(#noriGradient)"/>
+  <circle cx="205" cy="120" r="10" fill="url(#riceGradient)"/>
+  <ellipse cx="205" cy="118" rx="4" ry="3" fill="url(#salmonGradient)"/>
+  <ellipse cx="205" cy="122" rx="2" ry="2" fill="url(#avocadoGradient)"/>
+  
+  <!-- Wasabi -->
+  <ellipse cx="120" cy="145" rx="8" ry="6" fill="url(#wasabiGradient)"/>
+  <path d="M 115 143 Q 120 140 125 143" stroke="#228b22" stroke-width="0.5" fill="none"/>
+  
+  <!-- Pickled ginger -->
+  <path d="M 170 140 Q 175 135 180 140 Q 185 145 190 140 Q 185 150 180 145 Q 175 150 170 145 Q 175 140 170 140" fill="#ffe4e1"/>
+  <path d="M 175 143 Q 180 140 185 143" stroke="#ffb6c1" stroke-width="0.3" fill="none"/>
+  
+  <!-- Soy sauce dish -->
+  <ellipse cx="80" cy="145" rx="12" ry="8" fill="#8b4513"/>
+  <ellipse cx="80" cy="143" rx="10" ry="6" fill="#2f4f4f"/>
+  
+  <!-- Chopsticks -->
+  <rect x="220" y="135" width="50" height="2" fill="#deb887" transform="rotate(15 245 136)"/>
+  <rect x="220" y="140" width="50" height="2" fill="#deb887" transform="rotate(15 245 141)"/>
+  <rect x="218" y="133" width="6" height="2" fill="#8b7355" transform="rotate(15 221 134)"/>
+  <rect x="218" y="138" width="6" height="2" fill="#8b7355" transform="rotate(15 221 139)"/>
+  
+  <!-- Sesame seeds on rice -->
+  <circle cx="88" cy="98" r="0.5" fill="#000"/>
+  <circle cx="92" cy="102" r="0.5" fill="#000"/>
+  <circle cx="123" cy="93" r="0.5" fill="#000"/>
+  <circle cx="127" cy="97" r="0.5" fill="#000"/>
+  <circle cx="175" cy="95" r="0.5" fill="#fff"/>
+  <circle cx="178" cy="98" r="0.5" fill="#fff"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="50" cy="50" r="3" fill="#ff69b4" opacity="0.4"/>
+  <circle cx="250" cy="60" r="4" fill="#98fb98" opacity="0.4"/>
+  <circle cx="40" cy="170" r="3" fill="#ffd700" opacity="0.4"/>
+  
+  <!-- Japanese characters decoration -->
+  <text x="150" y="25" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="#ffffff">寿司</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">COMBO SUSHI SPECIAL</text>
+</svg>

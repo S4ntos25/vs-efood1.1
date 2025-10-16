@@ -1,0 +1,11 @@
+<svg width="304" height="167" viewBox="0 0 304 167" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="304" height="167" fill="#8B4513"/>
+  <ellipse cx="152" cy="140" rx="120" ry="15" fill="#D2691E"/>
+  <ellipse cx="152" cy="130" rx="110" ry="12" fill="#228B22"/>
+  <ellipse cx="152" cy="120" rx="115" ry="10" fill="#FF6347"/>
+  <ellipse cx="152" cy="110" rx="118" ry="8" fill="#8B4513"/>
+  <ellipse cx="152" cy="100" rx="112" ry="10" fill="#FFD700"/>
+  <ellipse cx="152" cy="90" rx="125" ry="18" fill="#D2691E"/>
+  <text x="152" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">BIG BURGER</text>
+  <text x="152" y="70" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">CLASSIC</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="304" height="167" viewBox="0 0 304 167" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="304" height="167" fill="#8B4513"/>
+  <rect x="80" y="80" width="144" height="70" rx="5" fill="#DC143C"/>
+  <rect x="90" y="50" width="8" height="40" fill="#FFD700"/>
+  <rect x="105" y="45" width="8" height="45" fill="#FFD700"/>
+  <rect x="120" y="40" width="8" height="50" fill="#FFD700"/>
+  <rect x="135" y="35" width="8" height="55" fill="#FFD700"/>
+  <rect x="150" y="30" width="8" height="60" fill="#FFD700"/>
+  <rect x="165" y="35" width="8" height="55" fill="#FFD700"/>
+  <rect x="180" y="40" width="8" height="50" fill="#FFD700"/>
+  <rect x="195" y="45" width="8" height="45" fill="#FFD700"/>
+  <rect x="210" y="50" width="8" height="40" fill="#FFD700"/>
+  <text x="152" y="110" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">BATATA</text>
+  <text x="152" y="130" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">ESPECIAL</text>
+</svg>

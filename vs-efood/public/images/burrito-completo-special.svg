@@ -1,0 +1,182 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="plateGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5f5f5;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="tortillaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4e4bc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e6d3a3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4c4a0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="meatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="riceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f8f8ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="beansGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lettuceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90ee90;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7cfc00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32cd32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tomatoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6347;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff4500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc143c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cheeseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#daa520;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="guacamoleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#9acd32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b8e23;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="salsaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc143c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#d2691e;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="woodGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#deb887;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#d2b48c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bc9a6a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sourCreamGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f8ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with Mexican colors -->
+  <rect width="300" height="200" fill="#2e8b57"/>
+  <rect width="300" height="200" fill="url(#backgroundGradient)"/>
+  
+  <!-- Mexican flag colors decoration -->
+  <rect x="0" y="0" width="100" height="10" fill="#006847"/>
+  <rect x="100" y="0" width="100" height="10" fill="#ffffff"/>
+  <rect x="200" y="0" width="100" height="10" fill="#ce1126"/>
+  
+  <!-- Wooden serving board -->
+  <ellipse cx="150" cy="120" rx="140" ry="75" fill="url(#woodGradient)"/>
+  <ellipse cx="150" cy="115" rx="135" ry="70" fill="#deb887"/>
+  <path d="M 20 115 Q 150 105 280 115" stroke="#bc9a6a" stroke-width="2" fill="none"/>
+  <path d="M 30 125 Q 150 115 270 125" stroke="#bc9a6a" stroke-width="1" fill="none"/>
+  
+  <!-- Traditional Mexican plate -->
+  <ellipse cx="150" cy="120" rx="120" ry="65" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="118" rx="115" ry="60" fill="#ffffff" opacity="0.9"/>
+  <circle cx="150" cy="118" r="8" fill="#8b4513" opacity="0.3"/>
+  <circle cx="150" cy="118" r="6" fill="#a0522d" opacity="0.2"/>
+  
+  <!-- Large Burrito (main focus) -->
+  <ellipse cx="150" cy="105" rx="80" ry="25" fill="url(#tortillaGradient)"/>
+  <ellipse cx="150" cy="103" rx="75" ry="22" fill="#f4e4bc"/>
+  
+  <!-- Tortilla texture lines -->
+  <path d="M 80 103 Q 150 98 220 103" stroke="#d4c4a0" stroke-width="1" fill="none"/>
+  <path d="M 85 108 Q 150 103 215 108" stroke="#d4c4a0" stroke-width="0.8" fill="none"/>
+  <path d="M 90 113 Q 150 108 210 113" stroke="#d4c4a0" stroke-width="0.6" fill="none"/>
+  
+  <!-- Burrito filling layers (visible from ends) -->
+  <!-- Left end filling -->
+  <ellipse cx="75" cy="105" rx="8" ry="20" fill="url(#meatGradient)"/>
+  <ellipse cx="77" cy="105" rx="6" ry="18" fill="url(#riceGradient)"/>
+  <ellipse cx="79" cy="105" rx="4" ry="16" fill="url(#beansGradient)"/>
+  <ellipse cx="81" cy="105" rx="3" ry="14" fill="url(#lettuceGradient)"/>
+  <ellipse cx="82" cy="105" rx="2" ry="12" fill="url(#tomatoGradient)"/>
+  <ellipse cx="83" cy="105" rx="1" ry="10" fill="url(#cheeseGradient)"/>
+  
+  <!-- Right end filling -->
+  <ellipse cx="225" cy="105" rx="8" ry="20" fill="url(#meatGradient)"/>
+  <ellipse cx="223" cy="105" rx="6" ry="18" fill="url(#riceGradient)"/>
+  <ellipse cx="221" cy="105" rx="4" ry="16" fill="url(#beansGradient)"/>
+  <ellipse cx="219" cy="105" rx="3" ry="14" fill="url(#lettuceGradient)"/>
+  <ellipse cx="218" cy="105" rx="2" ry="12" fill="url(#tomatoGradient)"/>
+  <ellipse cx="217" cy="105" rx="1" ry="10" fill="url(#cheeseGradient)"/>
+  
+  <!-- Burrito wrap seam -->
+  <path d="M 70 105 Q 150 100 230 105" stroke="#e6d3a3" stroke-width="2" fill="none"/>
+  
+  <!-- Melted cheese dripping -->
+  <path d="M 120 125 Q 125 130 130 125 Q 135 130 140 125" stroke="url(#cheeseGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M 160 125 Q 165 130 170 125 Q 175 130 180 125" stroke="url(#cheeseGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+  
+  <!-- Sour cream dollops -->
+  <ellipse cx="110" cy="130" rx="8" ry="5" fill="url(#sourCreamGradient)"/>
+  <ellipse cx="190" cy="130" rx="8" ry="5" fill="url(#sourCreamGradient)"/>
+  <circle cx="108" cy="128" r="1" fill="#f0f0f0"/>
+  <circle cx="192" cy="128" r="1" fill="#f0f0f0"/>
+  
+  <!-- Guacamole bowl -->
+  <ellipse cx="80" cy="145" rx="18" ry="12" fill="#8b4513"/>
+  <ellipse cx="80" cy="143" rx="16" ry="10" fill="url(#guacamoleGradient)"/>
+  <circle cx="77" cy="141" r="2" fill="#228b22"/>
+  <circle cx="83" cy="143" r="1.5" fill="#32cd32"/>
+  <circle cx="80" cy="145" r="1" fill="#6b8e23"/>
+  
+  <!-- Salsa bowl -->
+  <ellipse cx="220" cy="145" rx="18" ry="12" fill="#8b4513"/>
+  <ellipse cx="220" cy="143" rx="16" ry="10" fill="url(#salsaGradient)"/>
+  <circle cx="217" cy="141" r="2" fill="#8b0000"/>
+  <circle cx="223" cy="143" r="1.5" fill="#ff6347"/>
+  <circle cx="220" cy="145" r="1" fill="#dc143c"/>
+  
+  <!-- Tortilla chips -->
+  <path d="M 50 140 L 65 135 L 60 155 Z" fill="#f4e4bc"/>
+  <path d="M 52 142 L 62 138 L 58 152 Z" fill="#e6d3a3"/>
+  <path d="M 240 140 L 255 135 L 250 155 Z" fill="#f4e4bc"/>
+  <path d="M 242 142 L 252 138 L 248 152 Z" fill="#e6d3a3"/>
+  
+  <!-- Lime wedges -->
+  <path d="M 100 155 Q 105 150 110 155 Q 105 160 100 155" fill="#32cd32"/>
+  <path d="M 102 155 Q 105 152 108 155" stroke="#228b22" stroke-width="0.5" fill="none"/>
+  <path d="M 190 155 Q 195 150 200 155 Q 195 160 190 155" fill="#32cd32"/>
+  <path d="M 192 155 Q 195 152 198 155" stroke="#228b22" stroke-width="0.5" fill="none"/>
+  
+  <!-- Cilantro garnish on burrito -->
+  <path d="M 130 95 Q 132 90 134 95 Q 136 90 138 95" stroke="#228b22" stroke-width="1" fill="none"/>
+  <path d="M 162 95 Q 164 90 166 95 Q 168 90 170 95" stroke="#228b22" stroke-width="1" fill="none"/>
+  <path d="M 145 92 Q 147 87 149 92 Q 151 87 153 92" stroke="#228b22" stroke-width="1" fill="none"/>
+  
+  <!-- Jalapeño slices on plate -->
+  <ellipse cx="120" cy="140" rx="5" ry="3" fill="#228b22"/>
+  <ellipse cx="180" cy="140" rx="5" ry="3" fill="#228b22"/>
+  <circle cx="120" cy="140" r="1.5" fill="#32cd32"/>
+  <circle cx="180" cy="140" r="1.5" fill="#32cd32"/>
+  
+  <!-- Steam effects -->
+  <path d="M 130 85 Q 132 80 134 85 Q 136 80 138 85" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 150 82 Q 152 77 154 82 Q 156 77 158 82" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 170 85 Q 172 80 174 85 Q 176 80 178 85" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.6"/>
+  
+  <!-- Decorative Mexican elements -->
+  <circle cx="40" cy="40" r="6" fill="#ce1126" opacity="0.6"/>
+  <circle cx="260" cy="50" r="7" fill="#006847" opacity="0.5"/>
+  <circle cx="30" cy="170" r="5" fill="#ffd700" opacity="0.7"/>
+  <circle cx="270" cy="160" r="6" fill="#ce1126" opacity="0.4"/>
+  
+  <!-- Additional tortilla chips scattered -->
+  <path d="M 35 60 L 50 55 L 45 75 Z" fill="#f4e4bc"/>
+  <path d="M 250 70 L 265 65 L 260 85 Z" fill="#f4e4bc"/>
+  <path d="M 40 180 L 55 175 L 50 195 Z" fill="#e6d3a3"/>
+  <path d="M 245 175 L 260 170 L 255 190 Z" fill="#e6d3a3"/>
+  
+  <!-- Mexican text decoration -->
+  <text x="150" y="25" text-anchor="middle" font-family="serif" font-size="16" font-weight="bold" fill="#ce1126">¡Burrito!</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#006847">BURRITO COMPLETO SPECIAL</text>
+</svg>

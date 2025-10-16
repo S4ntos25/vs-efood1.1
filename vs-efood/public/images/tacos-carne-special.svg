@@ -1,0 +1,161 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="plateGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5f5f5;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="tortillaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4e4bc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e6d3a3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4c4a0;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="meatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lettuceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90ee90;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7cfc00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32cd32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tomatoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6347;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff4500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc143c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cheeseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#daa520;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="guacamoleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#9acd32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b8e23;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="salsaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc143c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#d2691e;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="woodGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#deb887;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#d2b48c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bc9a6a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with Mexican colors -->
+  <rect width="300" height="200" fill="#2e8b57"/>
+  <rect width="300" height="200" fill="url(#backgroundGradient)"/>
+  
+  <!-- Mexican flag colors decoration -->
+  <rect x="0" y="0" width="100" height="10" fill="#006847"/>
+  <rect x="100" y="0" width="100" height="10" fill="#ffffff"/>
+  <rect x="200" y="0" width="100" height="10" fill="#ce1126"/>
+  
+  <!-- Wooden serving board -->
+  <ellipse cx="150" cy="120" rx="130" ry="70" fill="url(#woodGradient)"/>
+  <ellipse cx="150" cy="115" rx="125" ry="65" fill="#deb887"/>
+  <path d="M 30 115 Q 150 105 270 115" stroke="#bc9a6a" stroke-width="2" fill="none"/>
+  <path d="M 40 125 Q 150 115 260 125" stroke="#bc9a6a" stroke-width="1" fill="none"/>
+  
+  <!-- Traditional Mexican plate -->
+  <ellipse cx="150" cy="120" rx="110" ry="60" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="118" rx="105" ry="55" fill="#ffffff" opacity="0.9"/>
+  <circle cx="150" cy="118" r="8" fill="#8b4513" opacity="0.3"/>
+  <circle cx="150" cy="118" r="6" fill="#a0522d" opacity="0.2"/>
+  
+  <!-- Taco 1 (left) -->
+  <path d="M 70 90 Q 85 75 100 90 Q 95 110 85 115 Q 75 110 70 90" fill="url(#tortillaGradient)"/>
+  <path d="M 72 92 Q 85 78 98 92" stroke="#d4c4a0" stroke-width="1" fill="none"/>
+  <!-- Meat filling -->
+  <ellipse cx="85" cy="95" rx="12" ry="8" fill="url(#meatGradient)"/>
+  <circle cx="82" cy="93" r="2" fill="#654321"/>
+  <circle cx="88" cy="97" r="1.5" fill="#8b4513"/>
+  <!-- Lettuce -->
+  <path d="M 75 100 Q 80 95 85 100 Q 90 95 95 100" fill="url(#lettuceGradient)"/>
+  <!-- Tomato -->
+  <circle cx="80" cy="105" r="3" fill="url(#tomatoGradient)"/>
+  <circle cx="90" cy="103" r="2.5" fill="url(#tomatoGradient)"/>
+  <!-- Cheese -->
+  <path d="M 78 108 Q 85 105 92 108" stroke="url(#cheeseGradient)" stroke-width="3" fill="none"/>
+  
+  <!-- Taco 2 (center) -->
+  <path d="M 130 85 Q 145 70 160 85 Q 155 105 145 110 Q 135 105 130 85" fill="url(#tortillaGradient)"/>
+  <path d="M 132 87 Q 145 73 158 87" stroke="#d4c4a0" stroke-width="1" fill="none"/>
+  <!-- Meat filling -->
+  <ellipse cx="145" cy="90" rx="13" ry="9" fill="url(#meatGradient)"/>
+  <circle cx="142" cy="88" r="2" fill="#654321"/>
+  <circle cx="148" cy="92" r="1.5" fill="#8b4513"/>
+  <circle cx="145" cy="95" r="1" fill="#a0522d"/>
+  <!-- Lettuce -->
+  <path d="M 135 95 Q 140 90 145 95 Q 150 90 155 95" fill="url(#lettuceGradient)"/>
+  <!-- Tomato -->
+  <circle cx="140" cy="100" r="3" fill="url(#tomatoGradient)"/>
+  <circle cx="150" cy="98" r="2.5" fill="url(#tomatoGradient)"/>
+  <!-- Cheese -->
+  <path d="M 138 103 Q 145 100 152 103" stroke="url(#cheeseGradient)" stroke-width="3" fill="none"/>
+  
+  <!-- Taco 3 (right) -->
+  <path d="M 190 90 Q 205 75 220 90 Q 215 110 205 115 Q 195 110 190 90" fill="url(#tortillaGradient)"/>
+  <path d="M 192 92 Q 205 78 218 92" stroke="#d4c4a0" stroke-width="1" fill="none"/>
+  <!-- Meat filling -->
+  <ellipse cx="205" cy="95" rx="12" ry="8" fill="url(#meatGradient)"/>
+  <circle cx="202" cy="93" r="2" fill="#654321"/>
+  <circle cx="208" cy="97" r="1.5" fill="#8b4513"/>
+  <!-- Lettuce -->
+  <path d="M 195 100 Q 200 95 205 100 Q 210 95 215 100" fill="url(#lettuceGradient)"/>
+  <!-- Tomato -->
+  <circle cx="200" cy="105" r="3" fill="url(#tomatoGradient)"/>
+  <circle cx="210" cy="103" r="2.5" fill="url(#tomatoGradient)"/>
+  <!-- Cheese -->
+  <path d="M 198 108 Q 205 105 212 108" stroke="url(#cheeseGradient)" stroke-width="3" fill="none"/>
+  
+  <!-- Guacamole bowl -->
+  <ellipse cx="100" cy="145" rx="15" ry="10" fill="#8b4513"/>
+  <ellipse cx="100" cy="143" rx="13" ry="8" fill="url(#guacamoleGradient)"/>
+  <circle cx="98" cy="141" r="1" fill="#228b22"/>
+  <circle cx="102" cy="143" r="0.8" fill="#32cd32"/>
+  
+  <!-- Salsa bowl -->
+  <ellipse cx="200" cy="145" rx="15" ry="10" fill="#8b4513"/>
+  <ellipse cx="200" cy="143" rx="13" ry="8" fill="url(#salsaGradient)"/>
+  <circle cx="198" cy="141" r="1" fill="#8b0000"/>
+  <circle cx="202" cy="143" r="0.8" fill="#ff6347"/>
+  
+  <!-- Lime wedges -->
+  <path d="M 120 150 Q 125 145 130 150 Q 125 155 120 150" fill="#32cd32"/>
+  <path d="M 122 150 Q 125 147 128 150" stroke="#228b22" stroke-width="0.5" fill="none"/>
+  <path d="M 170 150 Q 175 145 180 150 Q 175 155 170 150" fill="#32cd32"/>
+  <path d="M 172 150 Q 175 147 178 150" stroke="#228b22" stroke-width="0.5" fill="none"/>
+  
+  <!-- Cilantro garnish -->
+  <path d="M 85 125 Q 87 120 89 125 Q 91 120 93 125" stroke="#228b22" stroke-width="1" fill="none"/>
+  <path d="M 145 125 Q 147 120 149 125 Q 151 120 153 125" stroke="#228b22" stroke-width="1" fill="none"/>
+  <path d="M 205 125 Q 207 120 209 125 Q 211 120 213 125" stroke="#228b22" stroke-width="1" fill="none"/>
+  
+  <!-- Jalapeño slices -->
+  <ellipse cx="60" cy="130" rx="4" ry="2" fill="#228b22"/>
+  <ellipse cx="240" cy="130" rx="4" ry="2" fill="#228b22"/>
+  <circle cx="60" cy="130" r="1" fill="#32cd32"/>
+  <circle cx="240" cy="130" r="1" fill="#32cd32"/>
+  
+  <!-- Decorative Mexican elements -->
+  <circle cx="40" cy="40" r="5" fill="#ce1126" opacity="0.6"/>
+  <circle cx="260" cy="50" r="6" fill="#006847" opacity="0.5"/>
+  <circle cx="30" cy="170" r="4" fill="#ffd700" opacity="0.7"/>
+  <circle cx="270" cy="160" r="5" fill="#ce1126" opacity="0.4"/>
+  
+  <!-- Tortilla chips scattered -->
+  <path d="M 50 60 L 60 55 L 55 70 Z" fill="#f4e4bc"/>
+  <path d="M 250 70 L 260 65 L 255 80 Z" fill="#f4e4bc"/>
+  <path d="M 45 180 L 55 175 L 50 190 Z" fill="#e6d3a3"/>
+  
+  <!-- Mexican text decoration -->
+  <text x="150" y="25" text-anchor="middle" font-family="serif" font-size="16" font-weight="bold" fill="#ce1126">¡Tacos!</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#006847">TACOS DE CARNE SPECIAL</text>
+</svg>
