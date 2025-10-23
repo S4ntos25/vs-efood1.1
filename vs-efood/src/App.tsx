@@ -4,6 +4,8 @@ import Header from './components/Header';
 import Home from './pages/Home';
 import Restaurant from './pages/Restaurant';
 import Cart from './pages/Cart';
+import Delivery from './pages/Delivery';
+import Confirmation from './pages/Confirmation';
 import { CartProvider } from './context/CartContext';
 
 function App() {
@@ -15,6 +17,8 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/restaurant/:id" element={<Restaurant />} />
           <Route path="/cart" element={<Cart />} />
+          <Route path="/delivery" element={<Delivery />} />
+          <Route path="/confirmation" element={<Confirmation />} />
         </Routes>
       </div>
     </CartProvider>

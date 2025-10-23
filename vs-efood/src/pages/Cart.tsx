@@ -1,6 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { useCart } from '../context/CartContext';
+import { useNavigate } from 'react-router-dom';
 
 const CartContainer = styled.div`
   padding: 56px 0 120px 0;
@@ -120,7 +121,8 @@ const EmptyCart = styled.div`
 `;
 
 const Cart: React.FC = () => {
-  const { items, removeFromCart, getTotalPrice, clearCart } = useCart();
+  const { items, removeFromCart, getTotalPrice } = useCart();
+  const navigate = useNavigate();
 
   if (items.length === 0) {
     return (
@@ -136,8 +138,7 @@ const Cart: React.FC = () => {
   }
 
   const handleCheckout = () => {
-    alert('Pedido realizado com sucesso!');
-    clearCart();
+    navigate('/delivery');
   };
 
   return (
